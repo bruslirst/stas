@@ -1,0 +1,66 @@
+F:\sharaga\mdk\mdk 11.01\m3wr1k\m3wr1k\obj\Debug\m3wr1k.csproj.AssemblyReference.cache
+F:\sharaga\mdk\mdk 11.01\m3wr1k\m3wr1k\obj\Debug\MainWindow.g.cs
+F:\sharaga\mdk\mdk 11.01\m3wr1k\m3wr1k\obj\Debug\Pages\AddEditBook.g.cs
+F:\sharaga\mdk\mdk 11.01\m3wr1k\m3wr1k\obj\Debug\Pages\AddEditIzdatelstvo.g.cs
+F:\sharaga\mdk\mdk 11.01\m3wr1k\m3wr1k\obj\Debug\Pages\AddEditPokupateli.g.cs
+F:\sharaga\mdk\mdk 11.01\m3wr1k\m3wr1k\obj\Debug\Pages\AddEditSotrudniki.g.cs
+F:\sharaga\mdk\mdk 11.01\m3wr1k\m3wr1k\obj\Debug\Pages\AddEditZakaz.g.cs
+F:\sharaga\mdk\mdk 11.01\m3wr1k\m3wr1k\obj\Debug\Pages\MainPage.g.cs
+F:\sharaga\mdk\mdk 11.01\m3wr1k\m3wr1k\obj\Debug\Pages\Othcet.g.cs
+F:\sharaga\mdk\mdk 11.01\m3wr1k\m3wr1k\obj\Debug\Pages\Poisk.g.cs
+F:\sharaga\mdk\mdk 11.01\m3wr1k\m3wr1k\obj\Debug\Pages\Procedura.g.cs
+F:\sharaga\mdk\mdk 11.01\m3wr1k\m3wr1k\obj\Debug\Pages\Spravka.g.cs
+F:\sharaga\mdk\mdk 11.01\m3wr1k\m3wr1k\obj\Debug\Pages\Ucet.g.cs
+F:\sharaga\mdk\mdk 11.01\m3wr1k\m3wr1k\obj\Debug\App.g.cs
+F:\sharaga\mdk\mdk 11.01\m3wr1k\m3wr1k\obj\Debug\m3wr1k_Content.g.cs
+F:\sharaga\mdk\mdk 11.01\m3wr1k\m3wr1k\obj\Debug\m3wr1k_MarkupCompile.cache
+F:\sharaga\mdk\mdk 11.01\m3wr1k\m3wr1k\obj\Debug\m3wr1k_MarkupCompile.lref
+F:\sharaga\mdk\mdk 11.01\m3wr1k\m3wr1k\bin\Debug\m3w.mdf
+F:\sharaga\mdk\mdk 11.01\m3wr1k\m3wr1k\bin\Debug\m3w_log.ldf
+F:\sharaga\mdk\mdk 11.01\m3wr1k\m3wr1k\bin\Debug\m3wr1k.exe.config
+F:\sharaga\mdk\mdk 11.01\m3wr1k\m3wr1k\bin\Debug\m3wr1k.exe
+F:\sharaga\mdk\mdk 11.01\m3wr1k\m3wr1k\bin\Debug\m3wr1k.pdb
+F:\sharaga\mdk\mdk 11.01\m3wr1k\m3wr1k\bin\Debug\EntityFramework.dll
+F:\sharaga\mdk\mdk 11.01\m3wr1k\m3wr1k\bin\Debug\EntityFramework.SqlServer.dll
+F:\sharaga\mdk\mdk 11.01\m3wr1k\m3wr1k\bin\Debug\EntityFramework.xml
+F:\sharaga\mdk\mdk 11.01\m3wr1k\m3wr1k\bin\Debug\EntityFramework.SqlServer.xml
+F:\sharaga\mdk\mdk 11.01\m3wr1k\m3wr1k\bin\Debug\ru\EntityFramework.resources.dll
+F:\sharaga\mdk\mdk 11.01\m3wr1k\m3wr1k\obj\Debug\MainWindow.baml
+F:\sharaga\mdk\mdk 11.01\m3wr1k\m3wr1k\obj\Debug\Pages\AddEditBook.baml
+F:\sharaga\mdk\mdk 11.01\m3wr1k\m3wr1k\obj\Debug\Pages\AddEditIzdatelstvo.baml
+F:\sharaga\mdk\mdk 11.01\m3wr1k\m3wr1k\obj\Debug\Pages\AddEditPokupateli.baml
+F:\sharaga\mdk\mdk 11.01\m3wr1k\m3wr1k\obj\Debug\Pages\AddEditSotrudniki.baml
+F:\sharaga\mdk\mdk 11.01\m3wr1k\m3wr1k\obj\Debug\Pages\AddEditZakaz.baml
+F:\sharaga\mdk\mdk 11.01\m3wr1k\m3wr1k\obj\Debug\Pages\MainPage.baml
+F:\sharaga\mdk\mdk 11.01\m3wr1k\m3wr1k\obj\Debug\Pages\Othcet.baml
+F:\sharaga\mdk\mdk 11.01\m3wr1k\m3wr1k\obj\Debug\Pages\Poisk.baml
+F:\sharaga\mdk\mdk 11.01\m3wr1k\m3wr1k\obj\Debug\Pages\Procedura.baml
+F:\sharaga\mdk\mdk 11.01\m3wr1k\m3wr1k\obj\Debug\Pages\Spravka.baml
+F:\sharaga\mdk\mdk 11.01\m3wr1k\m3wr1k\obj\Debug\Pages\Ucet.baml
+F:\sharaga\mdk\mdk 11.01\m3wr1k\m3wr1k\obj\Debug\m3wr1k.g.resources
+F:\sharaga\mdk\mdk 11.01\m3wr1k\m3wr1k\obj\Debug\m3wr1k.Properties.Resources.resources
+F:\sharaga\mdk\mdk 11.01\m3wr1k\m3wr1k\obj\Debug\m3wr1k.csproj.GenerateResource.cache
+F:\sharaga\mdk\mdk 11.01\m3wr1k\m3wr1k\obj\Debug\m3wr1k.csproj.CoreCompileInputs.cache
+F:\sharaga\mdk\mdk 11.01\m3wr1k\m3wr1k\obj\Debug\m3wr1k.csproj.Up2Date
+F:\sharaga\mdk\mdk 11.01\m3wr1k\m3wr1k\obj\Debug\m3wr1k.exe
+F:\sharaga\mdk\mdk 11.01\m3wr1k\m3wr1k\obj\Debug\m3wr1k.pdb
+C:\Users\Admin\Desktop\стася1101\m3wr1k\m3wr1k\obj\Debug\m3wr1k.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\стася1101\m3wr1k\m3wr1k\obj\Debug\m3wr1k.csproj.ResolveComReference.cache
+C:\Users\Admin\Desktop\стася1101\m3wr1k\m3wr1k\obj\Debug\MainWindow.g.cs
+C:\Users\Admin\Desktop\стася1101\m3wr1k\m3wr1k\obj\Debug\Pages\AddEditBook.g.cs
+C:\Users\Admin\Desktop\стася1101\m3wr1k\m3wr1k\obj\Debug\Pages\AddEditIzdatelstvo.g.cs
+C:\Users\Admin\Desktop\стася1101\m3wr1k\m3wr1k\obj\Debug\Pages\AddEditPokupateli.g.cs
+C:\Users\Admin\Desktop\стася1101\m3wr1k\m3wr1k\obj\Debug\Pages\AddEditSotrudniki.g.cs
+C:\Users\Admin\Desktop\стася1101\m3wr1k\m3wr1k\obj\Debug\Pages\AddEditZakaz.g.cs
+C:\Users\Admin\Desktop\стася1101\m3wr1k\m3wr1k\obj\Debug\Pages\MainPage.g.cs
+C:\Users\Admin\Desktop\стася1101\m3wr1k\m3wr1k\obj\Debug\Pages\Othcet.g.cs
+C:\Users\Admin\Desktop\стася1101\m3wr1k\m3wr1k\obj\Debug\Pages\Poisk.g.cs
+C:\Users\Admin\Desktop\стася1101\m3wr1k\m3wr1k\obj\Debug\Pages\Procedura.g.cs
+C:\Users\Admin\Desktop\стася1101\m3wr1k\m3wr1k\obj\Debug\Pages\Spravka.g.cs
+C:\Users\Admin\Desktop\стася1101\m3wr1k\m3wr1k\obj\Debug\Pages\Ucet.g.cs
+C:\Users\Admin\Desktop\стася1101\m3wr1k\m3wr1k\obj\Debug\App.g.cs
+C:\Users\Admin\Desktop\стася1101\m3wr1k\m3wr1k\obj\Debug\m3wr1k_Content.g.cs
+C:\Users\Admin\Desktop\стася1101\m3wr1k\m3wr1k\obj\Debug\m3wr1k_MarkupCompile.cache
+C:\Users\Admin\Desktop\стася1101\m3wr1k\m3wr1k\obj\Debug\m3wr1k_MarkupCompile.lref
+C:\Users\Admin\Desktop\стася1101\m3wr1k\m3wr1k\obj\Debug\m3wr1k.exe
+C:\Users\Admin\Desktop\стася1101\m3wr1k\m3wr1k\obj\Debug\m3wr1k.pdb

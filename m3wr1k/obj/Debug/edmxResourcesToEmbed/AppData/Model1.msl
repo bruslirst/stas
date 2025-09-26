@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="Хранилище m3wModelContainer" CdmEntityContainer="m3wEntities">
+    <EntitySetMapping Name="Book">
+      <EntityTypeMapping TypeName="m3wModel.Book">
+        <MappingFragment StoreEntitySet="Book">
+          <ScalarProperty Name="id_book" ColumnName="id_book" />
+          <ScalarProperty Name="Autor" ColumnName="Autor" />
+          <ScalarProperty Name="Name" ColumnName="Name" />
+          <ScalarProperty Name="Izdatelstvo" ColumnName="Izdatelstvo" />
+          <ScalarProperty Name="god_izdania" ColumnName="god_izdania" />
+          <ScalarProperty Name="Price" ColumnName="Price" />
+          <ScalarProperty Name="Number_redakcii" ColumnName="Number_redakcii" />
+          <ScalarProperty Name="Condition" ColumnName="Condition" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Izdatelstvo">
+      <EntityTypeMapping TypeName="m3wModel.Izdatelstvo">
+        <MappingFragment StoreEntitySet="Izdatelstvo">
+          <ScalarProperty Name="id_izdatelstva" ColumnName="id_izdatelstva" />
+          <ScalarProperty Name="name" ColumnName="name" />
+          <ScalarProperty Name="siti" ColumnName="siti" />
+          <ScalarProperty Name="god_izdania" ColumnName="god_izdania" />
+          <ScalarProperty Name="adress" ColumnName="adress" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Pokupateli">
+      <EntityTypeMapping TypeName="m3wModel.Pokupateli">
+        <MappingFragment StoreEntitySet="Pokupateli">
+          <ScalarProperty Name="id_pokup" ColumnName="id_pokup" />
+          <ScalarProperty Name="familia" ColumnName="familia" />
+          <ScalarProperty Name="Name" ColumnName="Name" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Sotrudniki">
+      <EntityTypeMapping TypeName="m3wModel.Sotrudniki">
+        <MappingFragment StoreEntitySet="Sotrudniki">
+          <ScalarProperty Name="id_sotr" ColumnName="id_sotr" />
+          <ScalarProperty Name="familia" ColumnName="familia" />
+          <ScalarProperty Name="name" ColumnName="name" />
+          <ScalarProperty Name="otcestvo" ColumnName="otcestvo" />
+          <ScalarProperty Name="adress" ColumnName="adress" />
+          <ScalarProperty Name="data_rojdenia" ColumnName="data_rojdenia" />
+          <ScalarProperty Name="numder_phone" ColumnName="numder_phone" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Zakaz">
+      <EntityTypeMapping TypeName="m3wModel.Zakaz">
+        <MappingFragment StoreEntitySet="Zakaz">
+          <ScalarProperty Name="id_zakaza" ColumnName="id_zakaza" />
+          <ScalarProperty Name="data_zakaza" ColumnName="data_zakaza" />
+          <ScalarProperty Name="Id_book" ColumnName="Id_book" />
+          <ScalarProperty Name="id_pokup" ColumnName="id_pokup" />
+          <ScalarProperty Name="id_sotr" ColumnName="id_sotr" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+  </EntityContainerMapping>
+</Mapping>

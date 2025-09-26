@@ -1,0 +1,127 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="Хранилище m3wModel" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <EntityType Name="Book">
+    <Key>
+      <PropertyRef Name="id_book" />
+    </Key>
+    <Property Name="id_book" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Autor" Type="nvarchar" MaxLength="50" />
+    <Property Name="Name" Type="nvarchar" MaxLength="50" />
+    <Property Name="Izdatelstvo" Type="nvarchar" MaxLength="50" />
+    <Property Name="god_izdania" Type="nchar" MaxLength="10" />
+    <Property Name="Price" Type="int" />
+    <Property Name="Number_redakcii" Type="nvarchar" MaxLength="50" />
+    <Property Name="Condition" Type="nvarchar" MaxLength="50" />
+  </EntityType>
+  <EntityType Name="Izdatelstvo">
+    <Key>
+      <PropertyRef Name="id_izdatelstva" />
+    </Key>
+    <Property Name="id_izdatelstva" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="name" Type="nvarchar" MaxLength="50" />
+    <Property Name="siti" Type="nvarchar" MaxLength="50" />
+    <Property Name="god_izdania" Type="nvarchar" MaxLength="50" />
+    <Property Name="adress" Type="nvarchar" MaxLength="50" />
+  </EntityType>
+  <EntityType Name="Pokupateli">
+    <Key>
+      <PropertyRef Name="id_pokup" />
+    </Key>
+    <Property Name="id_pokup" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="familia" Type="nvarchar" MaxLength="50" />
+    <Property Name="Name" Type="nvarchar" MaxLength="50" />
+  </EntityType>
+  <EntityType Name="Sotrudniki">
+    <Key>
+      <PropertyRef Name="id_sotr" />
+    </Key>
+    <Property Name="id_sotr" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="familia" Type="nvarchar" MaxLength="50" />
+    <Property Name="name" Type="nvarchar" MaxLength="50" />
+    <Property Name="otcestvo" Type="nvarchar" MaxLength="50" />
+    <Property Name="adress" Type="nvarchar" MaxLength="50" />
+    <Property Name="data_rojdenia" Type="date" />
+    <Property Name="numder_phone" Type="nvarchar" MaxLength="50" />
+  </EntityType>
+  <EntityType Name="Zakaz">
+    <Key>
+      <PropertyRef Name="id_zakaza" />
+    </Key>
+    <Property Name="id_zakaza" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="data_zakaza" Type="date" />
+    <Property Name="Id_book" Type="int" />
+    <Property Name="id_pokup" Type="int" />
+    <Property Name="id_sotr" Type="int" />
+  </EntityType>
+  <Association Name="FK_Book_Izdatelstvo">
+    <End Role="Izdatelstvo" Type="Self.Izdatelstvo" Multiplicity="1" />
+    <End Role="Book" Type="Self.Book" Multiplicity="0..1" />
+    <ReferentialConstraint>
+      <Principal Role="Izdatelstvo">
+        <PropertyRef Name="id_izdatelstva" />
+      </Principal>
+      <Dependent Role="Book">
+        <PropertyRef Name="id_book" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Zakaz_Book">
+    <End Role="Book" Type="Self.Book" Multiplicity="0..1" />
+    <End Role="Zakaz" Type="Self.Zakaz" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Book">
+        <PropertyRef Name="id_book" />
+      </Principal>
+      <Dependent Role="Zakaz">
+        <PropertyRef Name="Id_book" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Zakaz_Pokupateli">
+    <End Role="Pokupateli" Type="Self.Pokupateli" Multiplicity="0..1" />
+    <End Role="Zakaz" Type="Self.Zakaz" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Pokupateli">
+        <PropertyRef Name="id_pokup" />
+      </Principal>
+      <Dependent Role="Zakaz">
+        <PropertyRef Name="id_pokup" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Zakaz_Sotrudniki">
+    <End Role="Sotrudniki" Type="Self.Sotrudniki" Multiplicity="0..1" />
+    <End Role="Zakaz" Type="Self.Zakaz" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Sotrudniki">
+        <PropertyRef Name="id_sotr" />
+      </Principal>
+      <Dependent Role="Zakaz">
+        <PropertyRef Name="id_sotr" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="Хранилище m3wModelContainer">
+    <EntitySet Name="Book" EntityType="Self.Book" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Izdatelstvo" EntityType="Self.Izdatelstvo" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Pokupateli" EntityType="Self.Pokupateli" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Sotrudniki" EntityType="Self.Sotrudniki" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Zakaz" EntityType="Self.Zakaz" Schema="dbo" store:Type="Tables" />
+    <AssociationSet Name="FK_Book_Izdatelstvo" Association="Self.FK_Book_Izdatelstvo">
+      <End Role="Izdatelstvo" EntitySet="Izdatelstvo" />
+      <End Role="Book" EntitySet="Book" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Zakaz_Book" Association="Self.FK_Zakaz_Book">
+      <End Role="Book" EntitySet="Book" />
+      <End Role="Zakaz" EntitySet="Zakaz" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Zakaz_Pokupateli" Association="Self.FK_Zakaz_Pokupateli">
+      <End Role="Pokupateli" EntitySet="Pokupateli" />
+      <End Role="Zakaz" EntitySet="Zakaz" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Zakaz_Sotrudniki" Association="Self.FK_Zakaz_Sotrudniki">
+      <End Role="Sotrudniki" EntitySet="Sotrudniki" />
+      <End Role="Zakaz" EntitySet="Zakaz" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="18ec591229844bd7946ab519ad339b67" Name="Diagram1" ZoomLevel="80">
+        <EntityTypeShape EntityType="m3wModel.Book" Width="1.5" PointX="2.875" PointY="0.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="m3wModel.Izdatelstvo" Width="1.5" PointX="0.5" PointY="0.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="m3wModel.Pokupateli" Width="1.5" PointX="3.875" PointY="4.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="m3wModel.Sotrudniki" Width="1.5" PointX="0.625" PointY="3.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="m3wModel.Zakaz" Width="1.5" PointX="4.875" PointY="1.125" IsExpanded="true" />
+        <AssociationConnector Association="m3wModel.FK_Book_Izdatelstvo" ManuallyRouted="false" />
+        <AssociationConnector Association="m3wModel.FK_Zakaz_Book" ManuallyRouted="false" />
+        <AssociationConnector Association="m3wModel.FK_Zakaz_Pokupateli" ManuallyRouted="false" />
+        <AssociationConnector Association="m3wModel.FK_Zakaz_Sotrudniki" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

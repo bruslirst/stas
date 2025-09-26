@@ -1,0 +1,125 @@
+﻿<Page x:Class="m3wr1k.Pages.Spravka"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:m3wr1k.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Spravka" Loaded="Page_Loaded">
+
+    <Grid>
+        <TabControl Grid.Row="0">
+            <TabItem Header="Book">
+                <StackPanel Background="WhiteSmoke">
+                    <DataGrid x:Name="grup1" HorizontalContentAlignment="Stretch" AutoGenerateColumns="False" IsReadOnly="True">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="Номер книги" Binding="{Binding id_book}"/>
+                            <DataGridTextColumn Header="Автор" Binding="{Binding Autor}"/>
+                            <DataGridTextColumn Header="Название" Binding="{Binding Name}"/>
+                            <DataGridTextColumn Header="Издательство" Binding="{Binding Izdatelstvo}"/>
+                            <DataGridTextColumn Header="Год издания" Binding="{Binding god_izdania, StringFormat=\{0:yyyy\}}"/>
+                            <DataGridTextColumn Header="Цена" Binding="{Binding Price}"/>
+                            <DataGridTextColumn Header="Номер издательства" Binding="{Binding Number_redakcii}"/>
+                            <DataGridTextColumn Header="Состояние" Binding="{Binding Condition}"/>
+                            <DataGridTemplateColumn>
+                                <DataGridTemplateColumn.CellTemplate>
+                                    <DataTemplate>
+                                        <Button  x:Name="rebut" Content="Изменить" Margin="5" Height="30" Width="150" Click="rebut_Click"/>
+                                    </DataTemplate>
+                                </DataGridTemplateColumn.CellTemplate>
+                            </DataGridTemplateColumn>
+                        </DataGrid.Columns>
+                    </DataGrid>
+                    <StackPanel Orientation="Horizontal" Grid.Row="1">
+                        <Button x:Name="AddBtn" Content="Добавить" Margin="5" Height="30" Width="150" Click="AddBtn_Click" Background="Green"/>
+                        <Button x:Name="udalit" Content="Удалить" Margin="5" Height="30" Width="150" Click="udalit_Click" Background="Red"/>
+                        <Button x:Name="nazad" Content="Назад" Height="30" Width="150" Click="nazad_Click_1" Background="Orange"/>
+                    </StackPanel>
+                </StackPanel>
+            </TabItem>
+            <TabItem Header="Izdatelstvo">
+                <StackPanel Background="WhiteSmoke">
+                    <DataGrid x:Name="grup2" HorizontalContentAlignment="Stretch" AutoGenerateColumns="False" IsReadOnly="True">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="id должности" Binding="{Binding id_izdatelstva}"/>
+                            <DataGridTextColumn Header="Название издательства" Binding="{Binding name}"/>
+                            <DataGridTextColumn Header="Город" Binding="{Binding siti}"/>
+                            <DataGridTextColumn Header="Адрес" Binding="{Binding adress}"/>
+                            <DataGridTemplateColumn>
+                                <DataGridTemplateColumn.CellTemplate>
+                                    <DataTemplate>
+                                        <Button  x:Name="rebut1" Content="Изменить" Margin="5" Height="30" Width="150" Click="rebut1_Click"/>
+                                    </DataTemplate>
+                                </DataGridTemplateColumn.CellTemplate>
+                            </DataGridTemplateColumn>
+                        </DataGrid.Columns>
+                    </DataGrid>
+                    <StackPanel Orientation="Horizontal" Grid.Row="1">
+                        <Button x:Name="AddBtn1" Content="Добавить" Margin="5" Height="30" Width="150" Click="AddBtn1_Click" Background="Green"/>
+                        <Button x:Name="udalit1" Content="Удалить" Margin="5" Height="30" Width="150" Click="udalit1_Click" Background="Red"/>
+                        <Button x:Name="nazad1" Content="Назад" Margin="5" Height="30" Width="150" Click="nazad1_Click" Background="Orange"/>
+                    </StackPanel>
+                </StackPanel>
+            </TabItem>
+            <TabItem Header="Pokupateli" RenderTransformOrigin="0.5,0.5">
+                <TabItem.RenderTransform>
+                    <TransformGroup>
+                        <ScaleTransform/>
+                        <SkewTransform/>
+                        <RotateTransform Angle="-0.594"/>
+                        <TranslateTransform/>
+                    </TransformGroup>
+                </TabItem.RenderTransform>
+                <StackPanel Background="WhiteSmoke">
+                    <DataGrid x:Name="grup3" HorizontalContentAlignment="Stretch" AutoGenerateColumns="False" IsReadOnly="True">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="id покупателя" Binding="{Binding id_pokup}"/>
+                            <DataGridTextColumn Header="Фамилия" Binding="{Binding familia}"/>
+                            <DataGridTextColumn Header="Имя" Binding="{Binding Name}"/>
+                            <DataGridTemplateColumn>
+                                <DataGridTemplateColumn.CellTemplate>
+                                    <DataTemplate>
+                                        <Button x:Name="rebut2" Content="Изменить" Margin="5" Height="30" Width="150" Click="rebut2_Click"/>
+                                    </DataTemplate>
+                                </DataGridTemplateColumn.CellTemplate>
+                            </DataGridTemplateColumn>
+                        </DataGrid.Columns>
+                    </DataGrid>
+                    <StackPanel Orientation="Horizontal" Grid.Row="1">
+                        <Button x:Name="AddBtn2" Content="Добавить" Margin="5" Height="30" Width="150" Click="AddBtn2_Click" Background="Green"/>
+                        <Button x:Name="udalit2" Content="Удалить" Margin="5" Height="30" Width="150" Click="udalit2_Click" Background="Red"/>
+                        <Button x:Name="nazad2" Content="Назад" Height="30" Width="150" Click="nazad2_Click" Background="Orange"/>
+                    </StackPanel>
+                </StackPanel>
+            </TabItem>
+            <TabItem Header="Sotrudniki">
+                <StackPanel Background="WhiteSmoke">
+                    <DataGrid x:Name="grup4" HorizontalContentAlignment="Stretch" AutoGenerateColumns="False" IsReadOnly="True">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="id_S сотрудника" Binding="{Binding id_sotr}"/>
+                            <DataGridTextColumn Header="Фамилия" Binding="{Binding familiaм}"/>
+                            <DataGridTextColumn Header="Имя" Binding="{Binding name}"/>
+                            <DataGridTextColumn Header="Отчество" Binding="{Binding otcestvo}"/>
+                            <DataGridTextColumn Header="Адрес" Binding="{Binding adress}"/>
+                            <DataGridTextColumn Header="Дата рождения" Binding="{Binding data_rojdenia,StringFormat=\{dd:MM:yyyy\}}"/>
+                            <DataGridTextColumn Header="Номер телефона" Binding="{Binding numder_phone}"/>
+                            <DataGridTemplateColumn>
+                                <DataGridTemplateColumn.CellTemplate>
+                                    <DataTemplate>
+                                        <Button x:Name="rebut3" Content="Изменить" Margin="5" Height="30" Width="150" Click="rebut3_Click"/>
+                                    </DataTemplate>
+                                </DataGridTemplateColumn.CellTemplate>
+                            </DataGridTemplateColumn>
+                        </DataGrid.Columns>
+                    </DataGrid>
+                    <StackPanel Orientation="Horizontal" Grid.Row="1">
+                        <Button x:Name="AddBtn3" Content="Добавить" Margin="5" Height="30" Width="150" Click="AddBtn3_Click" Background="Green"/>
+                        <Button x:Name="udalit3" Content="Удалить" Margin="5" Height="30" Width="150" Click="udalit3_Click" Background="Red"/>
+                        <Button x:Name="nazad3" Content="Назад" Height="30" Width="150" Click="nazad3_Click" Background="Orange"/>
+                    </StackPanel>
+                </StackPanel>
+            </TabItem>
+        </TabControl>
+    </Grid>
+</Page>

@@ -1,0 +1,201 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\sharaga\\mdk\\mdk 11.01\\m3wr1k\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{35633415-B4B3-4319-B440-831FCAC4FAA4}|m3wr1k\\m3wr1k.csproj|f:\\sharaga\\mdk\\mdk 11.01\\m3wr1k\\m3wr1k\\pages\\othcet.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{35633415-B4B3-4319-B440-831FCAC4FAA4}|m3wr1k\\m3wr1k.csproj|solutionrelative:m3wr1k\\pages\\othcet.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35633415-B4B3-4319-B440-831FCAC4FAA4}|m3wr1k\\m3wr1k.csproj|f:\\sharaga\\mdk\\mdk 11.01\\m3wr1k\\m3wr1k\\pages\\othcet.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{35633415-B4B3-4319-B440-831FCAC4FAA4}|m3wr1k\\m3wr1k.csproj|solutionrelative:m3wr1k\\pages\\othcet.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35633415-B4B3-4319-B440-831FCAC4FAA4}|m3wr1k\\m3wr1k.csproj|f:\\sharaga\\mdk\\mdk 11.01\\m3wr1k\\m3wr1k\\pages\\procedura.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35633415-B4B3-4319-B440-831FCAC4FAA4}|m3wr1k\\m3wr1k.csproj|solutionrelative:m3wr1k\\pages\\procedura.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35633415-B4B3-4319-B440-831FCAC4FAA4}|m3wr1k\\m3wr1k.csproj|f:\\sharaga\\mdk\\mdk 11.01\\m3wr1k\\m3wr1k\\pages\\procedura.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{35633415-B4B3-4319-B440-831FCAC4FAA4}|m3wr1k\\m3wr1k.csproj|solutionrelative:m3wr1k\\pages\\procedura.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35633415-B4B3-4319-B440-831FCAC4FAA4}|m3wr1k\\m3wr1k.csproj|f:\\sharaga\\mdk\\mdk 11.01\\m3wr1k\\m3wr1k\\pages\\poisk.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{35633415-B4B3-4319-B440-831FCAC4FAA4}|m3wr1k\\m3wr1k.csproj|solutionrelative:m3wr1k\\pages\\poisk.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35633415-B4B3-4319-B440-831FCAC4FAA4}|m3wr1k\\m3wr1k.csproj|f:\\sharaga\\mdk\\mdk 11.01\\m3wr1k\\m3wr1k\\pages\\poisk.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{35633415-B4B3-4319-B440-831FCAC4FAA4}|m3wr1k\\m3wr1k.csproj|solutionrelative:m3wr1k\\pages\\poisk.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35633415-B4B3-4319-B440-831FCAC4FAA4}|m3wr1k\\m3wr1k.csproj|f:\\sharaga\\mdk\\mdk 11.01\\m3wr1k\\m3wr1k\\pages\\spravka.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35633415-B4B3-4319-B440-831FCAC4FAA4}|m3wr1k\\m3wr1k.csproj|solutionrelative:m3wr1k\\pages\\spravka.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35633415-B4B3-4319-B440-831FCAC4FAA4}|m3wr1k\\m3wr1k.csproj|f:\\sharaga\\mdk\\mdk 11.01\\m3wr1k\\m3wr1k\\pages\\ucet.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{35633415-B4B3-4319-B440-831FCAC4FAA4}|m3wr1k\\m3wr1k.csproj|solutionrelative:m3wr1k\\pages\\ucet.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35633415-B4B3-4319-B440-831FCAC4FAA4}|m3wr1k\\m3wr1k.csproj|f:\\sharaga\\mdk\\mdk 11.01\\m3wr1k\\m3wr1k\\pages\\ucet.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{35633415-B4B3-4319-B440-831FCAC4FAA4}|m3wr1k\\m3wr1k.csproj|solutionrelative:m3wr1k\\pages\\ucet.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35633415-B4B3-4319-B440-831FCAC4FAA4}|m3wr1k\\m3wr1k.csproj|f:\\sharaga\\mdk\\mdk 11.01\\m3wr1k\\m3wr1k\\pages\\spravka.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{35633415-B4B3-4319-B440-831FCAC4FAA4}|m3wr1k\\m3wr1k.csproj|solutionrelative:m3wr1k\\pages\\spravka.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35633415-B4B3-4319-B440-831FCAC4FAA4}|m3wr1k\\m3wr1k.csproj|f:\\sharaga\\mdk\\mdk 11.01\\m3wr1k\\m3wr1k\\pages\\addeditizdatelstvo.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{35633415-B4B3-4319-B440-831FCAC4FAA4}|m3wr1k\\m3wr1k.csproj|solutionrelative:m3wr1k\\pages\\addeditizdatelstvo.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Othcet.xaml.cs",
+              "DocumentMoniker": "F:\\sharaga\\mdk\\mdk 11.01\\m3wr1k\\m3wr1k\\Pages\\Othcet.xaml.cs",
+              "RelativeDocumentMoniker": "m3wr1k\\Pages\\Othcet.xaml.cs",
+              "ToolTip": "F:\\sharaga\\mdk\\mdk 11.01\\m3wr1k\\m3wr1k\\Pages\\Othcet.xaml.cs",
+              "RelativeToolTip": "m3wr1k\\Pages\\Othcet.xaml.cs",
+              "ViewState": "AgIAAIkAAAAAAAAAAAAwwA4AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T17:37:52.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Othcet.xaml",
+              "DocumentMoniker": "F:\\sharaga\\mdk\\mdk 11.01\\m3wr1k\\m3wr1k\\Pages\\Othcet.xaml",
+              "RelativeDocumentMoniker": "m3wr1k\\Pages\\Othcet.xaml",
+              "ToolTip": "F:\\sharaga\\mdk\\mdk 11.01\\m3wr1k\\m3wr1k\\Pages\\Othcet.xaml",
+              "RelativeToolTip": "m3wr1k\\Pages\\Othcet.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-06-11T17:35:54.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Pages\\Procedura.xaml.cs",
+              "DocumentMoniker": "F:\\sharaga\\mdk\\mdk 11.01\\m3wr1k\\m3wr1k\\Pages\\Procedura.xaml.cs",
+              "RelativeDocumentMoniker": "m3wr1k\\Pages\\Procedura.xaml.cs",
+              "ToolTip": "F:\\sharaga\\mdk\\mdk 11.01\\m3wr1k\\m3wr1k\\Pages\\Procedura.xaml.cs",
+              "RelativeToolTip": "m3wr1k\\Pages\\Procedura.xaml.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwEYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T17:19:29.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Procedura.xaml",
+              "DocumentMoniker": "F:\\sharaga\\mdk\\mdk 11.01\\m3wr1k\\m3wr1k\\Pages\\Procedura.xaml",
+              "RelativeDocumentMoniker": "m3wr1k\\Pages\\Procedura.xaml",
+              "ToolTip": "F:\\sharaga\\mdk\\mdk 11.01\\m3wr1k\\m3wr1k\\Pages\\Procedura.xaml",
+              "RelativeToolTip": "m3wr1k\\Pages\\Procedura.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-06-11T17:15:37.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Poisk.xaml.cs",
+              "DocumentMoniker": "F:\\sharaga\\mdk\\mdk 11.01\\m3wr1k\\m3wr1k\\Pages\\Poisk.xaml.cs",
+              "RelativeDocumentMoniker": "m3wr1k\\Pages\\Poisk.xaml.cs",
+              "ToolTip": "F:\\sharaga\\mdk\\mdk 11.01\\m3wr1k\\m3wr1k\\Pages\\Poisk.xaml.cs",
+              "RelativeToolTip": "m3wr1k\\Pages\\Poisk.xaml.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAswDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T17:03:13.418Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Poisk.xaml",
+              "DocumentMoniker": "F:\\sharaga\\mdk\\mdk 11.01\\m3wr1k\\m3wr1k\\Pages\\Poisk.xaml",
+              "RelativeDocumentMoniker": "m3wr1k\\Pages\\Poisk.xaml",
+              "ToolTip": "F:\\sharaga\\mdk\\mdk 11.01\\m3wr1k\\m3wr1k\\Pages\\Poisk.xaml",
+              "RelativeToolTip": "m3wr1k\\Pages\\Poisk.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-06-11T16:58:10.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Ucet.xaml.cs",
+              "DocumentMoniker": "F:\\sharaga\\mdk\\mdk 11.01\\m3wr1k\\m3wr1k\\Pages\\Ucet.xaml.cs",
+              "RelativeDocumentMoniker": "m3wr1k\\Pages\\Ucet.xaml.cs",
+              "ToolTip": "F:\\sharaga\\mdk\\mdk 11.01\\m3wr1k\\m3wr1k\\Pages\\Ucet.xaml.cs",
+              "RelativeToolTip": "m3wr1k\\Pages\\Ucet.xaml.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAQwD8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T16:51:42.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Ucet.xaml",
+              "DocumentMoniker": "F:\\sharaga\\mdk\\mdk 11.01\\m3wr1k\\m3wr1k\\Pages\\Ucet.xaml",
+              "RelativeDocumentMoniker": "m3wr1k\\Pages\\Ucet.xaml",
+              "ToolTip": "F:\\sharaga\\mdk\\mdk 11.01\\m3wr1k\\m3wr1k\\Pages\\Ucet.xaml",
+              "RelativeToolTip": "m3wr1k\\Pages\\Ucet.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-06-11T16:51:40.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Spravka.xaml.cs",
+              "DocumentMoniker": "F:\\sharaga\\mdk\\mdk 11.01\\m3wr1k\\m3wr1k\\Pages\\Spravka.xaml.cs",
+              "RelativeDocumentMoniker": "m3wr1k\\Pages\\Spravka.xaml.cs",
+              "ToolTip": "F:\\sharaga\\mdk\\mdk 11.01\\m3wr1k\\m3wr1k\\Pages\\Spravka.xaml.cs",
+              "RelativeToolTip": "m3wr1k\\Pages\\Spravka.xaml.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAgwCQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T16:44:07.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Spravka.xaml",
+              "DocumentMoniker": "F:\\sharaga\\mdk\\mdk 11.01\\m3wr1k\\m3wr1k\\Pages\\Spravka.xaml",
+              "RelativeDocumentMoniker": "m3wr1k\\Pages\\Spravka.xaml",
+              "ToolTip": "F:\\sharaga\\mdk\\mdk 11.01\\m3wr1k\\m3wr1k\\Pages\\Spravka.xaml",
+              "RelativeToolTip": "m3wr1k\\Pages\\Spravka.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-06-11T16:47:09.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AddEditIzdatelstvo.xaml",
+              "DocumentMoniker": "F:\\sharaga\\mdk\\mdk 11.01\\m3wr1k\\m3wr1k\\Pages\\AddEditIzdatelstvo.xaml",
+              "RelativeDocumentMoniker": "m3wr1k\\Pages\\AddEditIzdatelstvo.xaml",
+              "ToolTip": "F:\\sharaga\\mdk\\mdk 11.01\\m3wr1k\\m3wr1k\\Pages\\AddEditIzdatelstvo.xaml",
+              "RelativeToolTip": "m3wr1k\\Pages\\AddEditIzdatelstvo.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-06-11T16:47:03.895Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
